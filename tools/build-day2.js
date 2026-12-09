@@ -46,7 +46,10 @@ const C = [
   ['请说慢一点。', 'Qǐng shuō màn yìdiǎn.', 'กรุณาพูดช้าลงหน่อย', '一 + เสียง 3 อ่านเป็น yì'],
   ['我听不懂。', 'Wǒ tīng bu dǒng.', 'ฉันฟังไม่เข้าใจ', 'ใช้เมื่อฟังไม่ทัน']
 ];
-const REVIEW = '你好 · 谢谢 · 不客气 · 对不起 · 没关系 · 再见 · 你叫什么名字？ · 我叫…… · 我是泰国人 · 你呢？';
+const REVIEW = [
+  ['你好', 'nǐ hǎo'], ['谢谢', 'xièxie'], ['不客气', 'bú kèqi'], ['对不起', 'duìbuqǐ'], ['没关系', 'méi guānxi'], ['再见', 'zàijiàn'],
+  ['你叫什么名字？', 'nǐ jiào shénme míngzi?'], ['我叫……', 'wǒ jiào ……'], ['我是泰国人', 'wǒ shì Tàiguórén'], ['你呢？', 'nǐ ne?']
+];
 const CHECK = [...A, ...B, ...C].map(r => r[2]);
 const WRITE = [['一', 'yī', 'หนึ่ง'], ['二', 'èr', 'สอง'], ['三', 'sān', 'สาม'], ['十', 'shí', 'สิบ'], ['工', 'gōng', 'งาน']];
 
@@ -103,7 +106,7 @@ function build() {
   <tr><td><span class="cb"></span>5 นาที</td><td><b>เอาตัวรอด</b> (กลุ่ม C) — ใช้ได้ทันทีเวลาฟังไม่ทัน</td></tr>
   <tr><td><span class="cb"></span>10 นาที</td><td><b>คัดตัวอักษร + ทดสอบตัวเอง</b> (หน้า 3)</td></tr>
   </table>
-  <div class="box"><b>ทบทวนวันที่ 1:</b><br><span class="zh" style="font-size:11pt">${REVIEW}</span></div>
+  <div class="box"><b>ทบทวนวันที่ 1:</b><br>${REVIEW.map(r => `<span style="display:inline-block;margin:0 4mm 1mm 0"><span class="zh" style="font-size:11pt">${r[0]}</span> <span class="py sm">${r[1]}</span></span>`).join("")}</div>
   <h2>ศัพท์ใหม่ที่จะสอน</h2>
   <table class="wt"><tr><th>จีน</th><th>พินอิน</th><th>ความหมาย</th></tr>` +
     W.map(w => `<tr><td class="hz zh">${esc(w[0])}</td><td class="py">${esc(w[1])}</td><td>${esc(w[2])}</td></tr>`).join('') + `</table>`;
