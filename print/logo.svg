@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="240" height="240">
+  <defs><path id="top" d="M 14,60 A 46,46 0 0 1 106,60"/></defs>
+  <circle cx="60" cy="60" r="57" fill="#fff" stroke="#a82b20" stroke-width="3"/>
+  <circle cx="60" cy="60" r="52" fill="none" stroke="#a82b20" stroke-width=".8"/>
+  <circle cx="60" cy="60" r="33" fill="#a82b20"/>
+  <text font-family="Loma, DejaVu Sans, sans-serif" font-size="10" font-weight="bold" fill="#a82b20" letter-spacing="2.2" text-anchor="middle"><textPath href="#top" startOffset="50%">SELF-STUDY</textPath></text>
+  <text x="60" y="100" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#a82b20" text-anchor="middle">★ ★ ★</text>
+  <text x="60" y="62" font-family="WenQuanYi Zen Hei, Noto Sans SC, sans-serif" font-size="34" fill="#fff" text-anchor="middle">学</text>
+  <text x="60" y="80" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle">ABC</text>
+</svg>

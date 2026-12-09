@@ -6,6 +6,20 @@ const { chromium } = require('playwright');
 const OUT = path.join(__dirname, '..', 'print');
 fs.mkdirSync(OUT, { recursive: true });
 
+
+// โลโก้ของเราเอง (ตราวงกลม: 学 + A) — ใช้ซ้ำได้ที่ print/logo.svg
+const LOGO = (size) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="${size}" height="${size}">
+  <defs><path id="top" d="M 14,60 A 46,46 0 0 1 106,60"/></defs>
+  <circle cx="60" cy="60" r="57" fill="#fff" stroke="#a82b20" stroke-width="3"/>
+  <circle cx="60" cy="60" r="52" fill="none" stroke="#a82b20" stroke-width=".8"/>
+  <circle cx="60" cy="60" r="33" fill="#a82b20"/>
+  <text font-family="Loma, DejaVu Sans, sans-serif" font-size="10" font-weight="bold" fill="#a82b20" letter-spacing="2.2" text-anchor="middle"><textPath href="#top" startOffset="50%">SELF-STUDY</textPath></text>
+  <text x="60" y="100" font-family="DejaVu Sans, sans-serif" font-size="8" fill="#a82b20" text-anchor="middle">★ ★ ★</text>
+  <text x="60" y="62" font-family="WenQuanYi Zen Hei, Noto Sans SC, sans-serif" font-size="34" fill="#fff" text-anchor="middle">学</text>
+  <text x="60" y="80" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle">ABC</text>
+</svg>`;
+fs.writeFileSync(path.join(OUT, 'logo.svg'), LOGO(240));
+
 const CSS = `
 @page { size: A4 landscape; margin: 0; }
 * { box-sizing: border-box; }
@@ -14,14 +28,14 @@ body { margin: 0; font-family: "Loma", "DejaVu Sans", "WenQuanYi Zen Hei", sans-
 .frame { height: 100%; border: 1.6mm solid #a82b20; padding: 2mm; }
 .inner { height: 100%; border: .4mm solid #a82b20; padding: 9mm 18mm; text-align: center; position: relative; }
 .zh { font-family: "WenQuanYi Zen Hei", "Noto Sans SC", sans-serif; }
-h1 { margin: 0; font-size: 30pt; color: #a82b20; }
+h1 { margin: 0; font-size: 27pt; color: #a82b20; }
 .en { font-size: 14pt; letter-spacing: .4mm; color: #555; margin-top: 1mm; }
 .zhT { font-size: 18pt; color: #a82b20; margin-top: 1mm; }
-.lead { margin: 8mm 0 2mm; font-size: 12pt; }
-.name { margin: 2mm auto 0; width: 150mm; border-bottom: .4mm solid #444; height: 13mm; }
+.lead { margin: 5mm 0 1mm; font-size: 12pt; }
+.name { margin: 1mm auto 0; width: 150mm; border-bottom: .4mm solid #444; height: 11mm; }
 .cap { font-size: 8.5pt; color: #777; }
-.text { margin: 6mm auto 0; font-size: 12pt; line-height: 1.7; max-width: 215mm; }
-.fields { display: flex; justify-content: center; gap: 12mm; margin-top: 7mm; font-size: 11pt; }
+.text { margin: 4mm auto 0; font-size: 12pt; line-height: 1.7; max-width: 215mm; }
+.fields { display: flex; justify-content: center; gap: 12mm; margin-top: 5mm; font-size: 11pt; }
 .f u { display: inline-block; width: 22mm; border-bottom: .3mm solid #444; text-decoration: none; }
 .cb { display: inline-block; width: 4mm; height: 4mm; border: .3mm solid #555; vertical-align: -.7mm; margin: 0 1.5mm 0 3mm; }
 .sig { position: absolute; left: 18mm; right: 18mm; bottom: 18mm; display: flex; justify-content: space-between; }
@@ -31,6 +45,7 @@ h1 { margin: 0; font-size: 30pt; color: #a82b20; }
 
 const html = `<!doctype html><html lang="th"><head><meta charset="utf-8"><title>Self-study certificate</title><style>${CSS}</style></head><body>
 <div class="page"><div class="frame"><div class="inner">
+  <div style="margin:-2mm 0 1mm">${LOGO(26 + 'mm')}</div>
   <h1>ใบรับรองการเรียนด้วยตนเอง</h1>
   <div class="en">CERTIFICATE OF SELF-STUDY</div>
   <div class="zhT zh">自学证书</div>
@@ -44,6 +59,7 @@ const html = `<!doctype html><html lang="th"><head><meta charset="utf-8"><title>
     <div class="f">เรียน <u></u> / 30 วัน</div>
     <div class="f">คะแนนทดสอบ <u></u> %</div>
   </div>
+  <div style="position:absolute;left:50%;bottom:12mm;margin-left:-12mm;opacity:.9">${LOGO('24mm')}</div>
   <div class="sig"><div>วันที่ · Date</div><div>ลายเซ็นผู้เรียน · Signature</div></div>
   <div class="note">เป็นใบรับรองที่ผู้เรียนทำขึ้นเองเพื่อเป็นกำลังใจ ไม่ใช่วุฒิการศึกษาหรือผลสอบ HSK / ภาษาอังกฤษอย่างเป็นทางการ</div>
 </div></div></div></body></html>`;
