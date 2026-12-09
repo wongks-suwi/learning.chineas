@@ -10,11 +10,11 @@ fs.mkdirSync(OUT, { recursive: true });
 // โลโก้ของเราเอง (ตราวงกลม: 学 + A) — ใช้ซ้ำได้ที่ print/logo.svg
 const LOGO = (size) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="${size}" height="${size}">
   <defs><path id="top" d="M 17,60 A 43,43 0 0 1 103,60"/><path id="bot" d="M 10,60 A 50,50 0 0 0 110,60"/></defs>
-  <circle cx="60" cy="60" r="58" fill="#fff" stroke="#a82b20" stroke-width="3"/>
-  <circle cx="60" cy="60" r="53" fill="none" stroke="#a82b20" stroke-width=".8"/>
-  <circle cx="60" cy="60" r="34" fill="#a82b20"/>
-  <text font-family="Loma, DejaVu Sans, sans-serif" font-size="8.6" font-weight="bold" fill="#a82b20" letter-spacing="1" text-anchor="middle"><textPath href="#top" startOffset="50%">LEARNING LANGUAGES</textPath></text>
-  <text font-family="Loma, DejaVu Sans, sans-serif" font-size="8.6" font-weight="bold" fill="#a82b20" letter-spacing="2.4" text-anchor="middle"><textPath href="#bot" startOffset="50%">COURSE</textPath></text>
+  <circle cx="60" cy="60" r="58" fill="#fff" stroke="#1f3a6b" stroke-width="3"/>
+  <circle cx="60" cy="60" r="53" fill="none" stroke="#1f3a6b" stroke-width=".8"/>
+  <circle cx="60" cy="60" r="34" fill="#1f3a6b"/>
+  <text font-family="Loma, DejaVu Sans, sans-serif" font-size="8.6" font-weight="bold" fill="#1f3a6b" letter-spacing="1" text-anchor="middle"><textPath href="#top" startOffset="50%">LEARNING LANGUAGES</textPath></text>
+  <text font-family="Loma, DejaVu Sans, sans-serif" font-size="8.6" font-weight="bold" fill="#1f3a6b" letter-spacing="2.4" text-anchor="middle"><textPath href="#bot" startOffset="50%">COURSE</textPath></text>
   <text x="60" y="62" font-family="WenQuanYi Zen Hei, Noto Sans SC, sans-serif" font-size="34" fill="#fff" text-anchor="middle">学</text>
   <text x="60" y="81" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle">ABC</text>
 </svg>`;
@@ -25,14 +25,14 @@ const CSS = `
 * { box-sizing: border-box; }
 body { margin: 0; font-family: "Loma", "DejaVu Sans", "WenQuanYi Zen Hei", sans-serif; color: #2b2b2b; }
 .page { width: 297mm; height: 210mm; padding: 9mm; }
-.frame { height: 100%; border: 1.6mm solid #a82b20; padding: 2mm; }
-.inner { height: 100%; border: .4mm solid #a82b20; padding: 6mm 18mm; text-align: center; position: relative; }
+.frame { height: 100%; border: 1.6mm solid #1f3a6b; padding: 2mm; }
+.inner { height: 100%; border: .4mm solid #1f3a6b; padding: 6mm 18mm; text-align: center; position: relative; }
 .zh { font-family: "WenQuanYi Zen Hei", "Noto Sans SC", sans-serif; }
-h1 { margin: 0; font-size: 25pt; color: #a82b20; }
+h1 { margin: 0; font-size: 25pt; color: #1f3a6b; }
 .en { font-size: 14pt; letter-spacing: .4mm; color: #555; margin-top: 1mm; }
-.zhT { font-size: 18pt; color: #a82b20; margin-top: 1mm; }
+.zhT { font-size: 18pt; color: #1f3a6b; margin-top: 1mm; }
 .org.th { font-size: 14pt; letter-spacing: 0; margin-bottom: 0; }
-.org { font-size: 10pt; letter-spacing: .6mm; color: #a82b20; font-weight: bold; margin-bottom: 1mm; }
+.org { font-size: 10pt; letter-spacing: .6mm; color: #1f3a6b; font-weight: bold; margin-bottom: 1mm; }
 .lead { margin: 3mm 0 0; font-size: 12pt; }
 .name { margin: 1mm auto 0; width: 150mm; border-bottom: .4mm solid #444; height: 11mm; }
 .cap { font-size: 8.5pt; color: #777; }

@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="240" height="240">
   <defs><path id="top" d="M 17,60 A 43,43 0 0 1 103,60"/><path id="bot" d="M 10,60 A 50,50 0 0 0 110,60"/></defs>
-  <circle cx="60" cy="60" r="58" fill="#fff" stroke="#a82b20" stroke-width="3"/>
-  <circle cx="60" cy="60" r="53" fill="none" stroke="#a82b20" stroke-width=".8"/>
-  <circle cx="60" cy="60" r="34" fill="#a82b20"/>
-  <text font-family="Loma, DejaVu Sans, sans-serif" font-size="8.6" font-weight="bold" fill="#a82b20" letter-spacing="1" text-anchor="middle"><textPath href="#top" startOffset="50%">LEARNING LANGUAGES</textPath></text>
-  <text font-family="Loma, DejaVu Sans, sans-serif" font-size="8.6" font-weight="bold" fill="#a82b20" letter-spacing="2.4" text-anchor="middle"><textPath href="#bot" startOffset="50%">COURSE</textPath></text>
+  <circle cx="60" cy="60" r="58" fill="#fff" stroke="#1f3a6b" stroke-width="3"/>
+  <circle cx="60" cy="60" r="53" fill="none" stroke="#1f3a6b" stroke-width=".8"/>
+  <circle cx="60" cy="60" r="34" fill="#1f3a6b"/>
+  <text font-family="Loma, DejaVu Sans, sans-serif" font-size="8.6" font-weight="bold" fill="#1f3a6b" letter-spacing="1" text-anchor="middle"><textPath href="#top" startOffset="50%">LEARNING LANGUAGES</textPath></text>
+  <text font-family="Loma, DejaVu Sans, sans-serif" font-size="8.6" font-weight="bold" fill="#1f3a6b" letter-spacing="2.4" text-anchor="middle"><textPath href="#bot" startOffset="50%">COURSE</textPath></text>
   <text x="60" y="62" font-family="WenQuanYi Zen Hei, Noto Sans SC, sans-serif" font-size="34" fill="#fff" text-anchor="middle">学</text>
   <text x="60" y="81" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle">ABC</text>
 </svg>
