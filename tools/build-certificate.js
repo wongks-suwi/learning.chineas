@@ -22,10 +22,10 @@ body { margin: 0; font-family: "Loma", "DejaVu Sans", "WenQuanYi Zen Hei", sans-
 .frame { height: 100%; border: 1.6mm solid #1f3a6b; padding: 2mm; }
 .inner { height: 100%; border: .4mm solid #1f3a6b; padding: 6mm 18mm; text-align: center; position: relative; }
 .zh { font-family: "WenQuanYi Zen Hei", "Noto Sans SC", sans-serif; }
-h1 { margin: 0; font-size: 25pt; color: #1f3a6b; }
+h1 { margin: 3mm 0 0; font-size: 28pt; color: #1f3a6b; }
 .en { font-size: 14pt; letter-spacing: .4mm; color: #555; margin-top: 1mm; }
 .zhT { font-size: 18pt; color: #1f3a6b; margin-top: 1mm; }
-.org.th { font-size: 14pt; letter-spacing: 0; margin-bottom: 0; }
+.org.th { font-size: 14pt; letter-spacing: .8mm; margin-bottom: 0; }
 .org { font-size: 10pt; letter-spacing: .6mm; color: #1f3a6b; font-weight: bold; margin-bottom: 1mm; }
 .lead { margin: 3mm 0 0; font-size: 12pt; }
 .name { margin: 1mm auto 0; width: 150mm; border-bottom: .4mm solid #444; height: 11mm; }
@@ -39,26 +39,23 @@ h1 { margin: 0; font-size: 25pt; color: #1f3a6b; }
 .note { position: absolute; left: 12mm; right: 12mm; bottom: 6mm; font-size: 8pt; color: #888; }
 `;
 
-const html = `<!doctype html><html lang="th"><head><meta charset="utf-8"><title>Learning Languages Course — Certificate</title><style>${CSS}</style></head><body>
+const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Learning Languages Course — Certificate</title><style>${CSS}</style></head><body>
 <div class="page"><div class="frame"><div class="inner">
-  <div style="margin:-2mm 0 1mm">${LOGO('30mm')}</div>
-  <div class="org th">สถาบันคอร์สสอนภาษา</div>
-  <div class="org">LEARNING LANGUAGES COURSE</div>
-  <h1>ใบรับรองการเรียนด้วยตนเอง</h1>
-  <div class="en">CERTIFICATE OF SELF-STUDY</div>
-  <div class="zhT zh">自学证书</div>
-  <div class="lead">ขอมอบให้ &nbsp;/&nbsp; Awarded to</div>
+  <div style="margin:0 0 2mm">${LOGO('30mm')}</div>
+  <div class="org th">LEARNING LANGUAGES COURSE</div>
+  <div class="org">LANGUAGE COURSE INSTITUTE</div>
+  <h1>Certificate of Self-Study</h1>
+  <div class="lead">This certificate is awarded to</div>
   <div class="name"></div>
-  <div class="cap">ชื่อผู้เรียน (เขียนเอง) · Name</div>
-  <div class="text">ผู้เรียนภาษาจีนและภาษาอังกฤษอย่างสม่ำเสมอครบ 1 เดือน<br>และผ่านแบบทดสอบรวมของเดือนด้วยคะแนนตั้งแต่ 80% ขึ้นไป<br>
-  <span style="font-size:10.5pt;color:#555">For consistent study and passing the monthly self-test with 80% or higher.</span></div>
+  <div class="cap">Name of learner</div>
+  <div class="text">for consistent study of Chinese and English for one month<br>and for passing the monthly self-test with a score of 80% or higher.</div>
   <div class="fields">
-    <div class="f">ภาษา <span class="cb"></span>จีน <span class="zh">中文</span> <span class="cb"></span>อังกฤษ English</div>
-    <div class="f">เรียน <u></u> / 30 วัน</div>
-    <div class="f">คะแนนทดสอบ <u></u> %</div>
+    <div class="f">Language <span class="cb"></span>Chinese <span class="cb"></span>English</div>
+    <div class="f">Days studied <u></u> / 30</div>
+    <div class="f">Test score <u></u> %</div>
   </div>
-  <div class="sig"><div>วันที่ · Date<br><span style="color:#777;font-size:8.5pt">ออก ณ สถาบันคอร์สสอนภาษา</span></div><div>ลายเซ็นผู้เรียน · Signature</div></div>
-  <div class="note">ออกโดยคอร์ส Learning Languages ของเราเองเพื่อเป็นกำลังใจ ไม่ใช่วุฒิการศึกษาหรือผลสอบ HSK / ภาษาอังกฤษอย่างเป็นทางการ</div>
+  <div class="sig"><div>Date<br><span style="color:#777;font-size:8.5pt">Issued at Learning Languages Course</span></div><div>Signature of learner</div></div>
+  <div class="note">Issued by our own course for encouragement only. This is not an official qualification or an HSK / English proficiency test result.</div>
 </div></div></div></body></html>`;
 
 (async () => {
