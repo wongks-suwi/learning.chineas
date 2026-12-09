@@ -8,15 +8,15 @@ fs.mkdirSync(OUT, { recursive: true });
 
 
 // โลโก้ของเราเอง (ตราวงกลม: 学 + A) — ใช้ซ้ำได้ที่ print/logo.svg
-const LOGO = (size) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="${size}" height="${size}">
-  <defs><path id="top" d="M 17,60 A 43,43 0 0 1 103,60"/><path id="bot" d="M 10,60 A 50,50 0 0 0 110,60"/></defs>
-  <circle cx="60" cy="60" r="58" fill="#fff" stroke="#1f3a6b" stroke-width="3"/>
-  <circle cx="60" cy="60" r="53" fill="none" stroke="#1f3a6b" stroke-width=".8"/>
-  <circle cx="60" cy="60" r="34" fill="#1f3a6b"/>
-  <text font-family="Loma, DejaVu Sans, sans-serif" font-size="8.6" font-weight="bold" fill="#1f3a6b" letter-spacing="1" text-anchor="middle"><textPath href="#top" startOffset="50%">LEARNING LANGUAGES</textPath></text>
-  <text font-family="Loma, DejaVu Sans, sans-serif" font-size="8.6" font-weight="bold" fill="#1f3a6b" letter-spacing="2.4" text-anchor="middle"><textPath href="#bot" startOffset="50%">COURSE</textPath></text>
-  <text x="60" y="62" font-family="WenQuanYi Zen Hei, Noto Sans SC, sans-serif" font-size="34" fill="#fff" text-anchor="middle">学</text>
-  <text x="60" y="81" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle">ABC</text>
+const LOGO = (size) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 90" width="${size}" style="height:auto">
+  <path d="M60,26 C44,17 22,17 5,24 L5,80 C22,73 44,73 60,82 C76,73 98,73 115,80 L115,24 C98,17 76,17 60,26 Z" fill="#8fb0dc"/>
+  <path d="M60,18 C44,9 24,9 9,15 L9,70 C24,64 44,64 60,72 Z" fill="#1f3a6b"/>
+  <path d="M60,18 C76,9 96,9 111,15 L111,70 C96,64 76,64 60,72 Z" fill="#1f3a6b"/>
+  <g stroke="#fff" stroke-width="2.4" stroke-linecap="round" fill="none">
+    <path d="M18,27 C28,24 40,25 52,30"/><path d="M18,37 C28,34 40,35 52,40"/><path d="M18,47 C28,44 40,45 52,50"/>
+    <path d="M102,27 C92,24 80,25 68,30"/><path d="M102,37 C92,34 80,35 68,40"/><path d="M102,47 C92,44 80,45 68,50"/>
+  </g>
+  <path d="M60,18 L60,72" stroke="#fff" stroke-width="2.2"/>
 </svg>`;
 fs.writeFileSync(path.join(OUT, 'logo.svg'), LOGO(240));
 
@@ -47,7 +47,7 @@ h1 { margin: 0; font-size: 25pt; color: #1f3a6b; }
 
 const html = `<!doctype html><html lang="th"><head><meta charset="utf-8"><title>Learning Languages Course — Certificate</title><style>${CSS}</style></head><body>
 <div class="page"><div class="frame"><div class="inner">
-  <div style="margin:-2mm 0 1mm">${LOGO('23mm')}</div>
+  <div style="margin:-2mm 0 1mm">${LOGO('30mm')}</div>
   <div class="org th">สถาบันคอร์สสอนภาษา</div>
   <div class="org">LEARNING LANGUAGES COURSE</div>
   <h1>ใบรับรองการเรียนด้วยตนเอง</h1>
@@ -63,7 +63,6 @@ const html = `<!doctype html><html lang="th"><head><meta charset="utf-8"><title>
     <div class="f">เรียน <u></u> / 30 วัน</div>
     <div class="f">คะแนนทดสอบ <u></u> %</div>
   </div>
-  <div style="position:absolute;left:50%;bottom:10mm;margin-left:-10mm;opacity:.9">${LOGO('20mm')}</div>
   <div class="sig"><div>วันที่ · Date<br><span style="color:#777;font-size:8.5pt">ออก ณ สถาบันคอร์สสอนภาษา</span></div><div>ลายเซ็นผู้เรียน · Signature</div></div>
   <div class="note">ออกโดยคอร์ส Learning Languages ของเราเองเพื่อเป็นกำลังใจ ไม่ใช่วุฒิการศึกษาหรือผลสอบ HSK / ภาษาอังกฤษอย่างเป็นทางการ</div>
 </div></div></div></body></html>`;

@@ -35,7 +35,7 @@
 
 - `chinese-day2.pdf` — ใบงานภาษาจีน "วันที่ 2" ตัวเลข ราคา เวลา งาน เอาตัวรอด 15 ประโยค (`node tools/build-day2.js`)
 
-- `self-study-certificate.pdf` — ใบรับรองการเรียนด้วยตนเอง มีโลโก้ของเราเอง `logo.svg` (เว้นชื่อให้เขียนเอง ไม่ใช่ใบรับรองทางการ) สร้างด้วย `node tools/build-certificate.js`
+- `self-study-certificate.pdf` — ใบรับรองการเรียนด้วยตนเอง มีโลโก้สัญลักษณ์หนังสือ (ไม่มีตัวอักษร) `logo.svg` (เว้นชื่อให้เขียนเอง ไม่ใช่ใบรับรองทางการ) สร้างด้วย `node tools/build-certificate.js`
 
 ### ชุดภาษาอังกฤษง่ายๆ (`print/everyday-english.pdf`)
 
