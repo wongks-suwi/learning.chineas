@@ -38,6 +38,9 @@
 - `self-study-certificate.pdf` — ใบรับรองการเรียนด้วยตนเอง มีโลโก้สัญลักษณ์หนังสือ (ไม่มีตัวอักษร) `logo.svg` (เว้นชื่อให้เขียนเอง ไม่ใช่ใบรับรองทางการ) สร้างด้วย `node tools/build-certificate.js`
 
 - `english-day3.pdf` — ใบงานภาษาอังกฤษ "วันที่ 3" อดีต + Could you… + งาน 24 ประโยค (`node tools/build-english-day3.js`)
+- `english-day4.pdf` — ใบงานภาษาอังกฤษ "วันที่ 4" ตัวเลข 11–100 วัน I'm going to / I'll ความชอบและงาน 24 ประโยค (`node tools/build-english-day4.js`)
+- `chinese-day3.pdf` — ใบงานภาษาจีน "วันที่ 3" เลข 11–99 ต่อราคา ทักทาย งาน อยากกิน/ดื่ม/นอน 16 ประโยค (`node tools/build-day3.js`)
+- `chinese-day3-pinyin.pdf` — ใบเสริมอ่าน-เขียนพินอิน: พยัญชนะ 23 ตัว วรรณยุกต์ 4 เสียง กฎวางเครื่องหมาย ฝึกอ่าน/ใส่เครื่องหมาย/คัดตัวอักษร (`node tools/build-day3-pinyin.js`)
 
 ### ชุดภาษาอังกฤษง่ายๆ (`print/everyday-english.pdf`)
 
