@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>เรียนภาษาจีน HSK 1 — 学汉语</title>
+  <meta name="claude:search" content="Interactive Chinese (Mandarin) course for Thai speakers, from zero to HSK 1. Pick a lesson to study vocabulary, grammar notes and dialogues with spoken audio, take quizzes, and review words with flashcards. Warm red and cream design, similar to a language-learning app like Duolingo or a textbook companion.">
+  <meta name="description" content="คอร์สภาษาจีนสำหรับคนไทย เริ่มจากศูนย์ถึง HSK 1 พร้อมเสียง แบบฝึกหัด และระบบทบทวนคำศัพท์">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/" aria-label="หน้าแรก"><span class="brand-zh">学汉语</span><span class="brand-th">เรียนภาษาจีน</span></a>
+    <nav class="nav" aria-label="เมนูหลัก">
+      <a href="#/" data-nav="home">หน้าแรก</a>
+      <a href="#/pinyin" data-nav="pinyin">พินอิน</a>
+      <a href="#/words" data-nav="words">คำศัพท์</a>
+      <a href="#/review" data-nav="review">ทบทวน <span id="dueBadge" class="badge" hidden></span></a>
+      <a href="#/test" data-nav="test">ข้อสอบรวม</a>
+    </nav>
+  </header>
+  <div id="voiceWarn" class="voice-warn" hidden></div>
+  <main id="app" tabindex="-1"></main>
+  <footer class="foot">
+    <p>คอร์สภาษาจีนระดับ HSK 1 · ความคืบหน้าเก็บไว้ในเบราว์เซอร์ของคุณเท่านั้น</p>
+  </footer>
+
+  <script src="js/data/pinyin.js"></script>
+  <script src="js/data/hsk1.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
